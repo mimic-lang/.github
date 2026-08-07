@@ -7,4 +7,8 @@
 **Mimic is a multi-dialect asynchronous programming language with concurrency
 at the runtime level.**
 
+[mimic-lang.org](https://mimic-lang.org)
+
+*Coming soon — the language is under active development.*
+
 </div>
